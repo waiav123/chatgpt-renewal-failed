@@ -141,6 +141,14 @@ footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;colo
 
   <p>The same article also explains why the checkout message is so vague: the merchant does not receive the reason. OpenAI states that it typically does not receive detailed decline reasons from banks, and that contacting the bank directly is often the quickest route. That single sentence explains most of the confusion on this query: two people with the same on-screen message can be in completely different situations.</p>
 
+  <h3>The one place where retry numbers are published, and why it does not apply here</h3>
+
+  <p>There is exactly one official page in this whole family of problems that states a retry schedule. It belongs to PayPal, in its developer documentation for subscriptions, and it says the payment is retried every five days, up to twice per billing cycle, after which the subscription is suspended. Those figures are real and quotable.</p>
+
+  <p>They also do not describe your case. That page is written for merchants integrating PayPal billing, and it governs subscriptions that a merchant charges through PayPal. If your ChatGPT subscription is billed directly by OpenAI, PayPal is not the party attempting the charge and its schedule never runs. If your subscription sits inside the App Store, Apple's documentation describes a billing retry state without publishing a count or an interval. The figures are correct and irrelevant, which is precisely how they end up quoted in articles about a different product.</p>
+
+  <p>The test is the receipt. A PayPal receipt means the PayPal schedule applies. An OpenAI receipt means it does not, and the schedule is unpublished. An Apple receipt means the state lives in the App Store subscription screen and the blog posts quoting five days are quoting someone else's system.</p>
+
   <h2 id="apple">Direct billing and App Store billing behave differently</h2>
 
   <p>The billing path matters more than the card. A subscription bought inside the iOS app is billed by Apple, and Apple's own retry behaviour applies; a subscription bought on the web is billed directly and follows the invoice flow instead.</p>
@@ -217,6 +225,16 @@ footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;colo
   </ul>
 
 </main>
+
+  <nav class="related" aria-label="Related payment notes" style="margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line,#e3e3e3);font-size:.95rem;">
+    <p style="margin:0 0 .5rem;font-weight:600;">Related payment notes</p>
+    <ul style="margin:0;padding-left:1.2rem;line-height:1.7;">
+      <li><a href="https://waiav123.github.io/subscription-downgraded-to-free/">Subscription downgraded to free: which of the four it is</a></li>
+      <li><a href="https://waiav123.github.io/charged-but-not-activated/">Charged but not activated: where the payment is stuck</a></li>
+      <li><a href="https://waiav123.github.io/currency-not-supported-card/">Currency not supported: why the card is rarely the problem</a></li>
+      <li><a href="https://waiav123.github.io/ai-sub-guide/" lang="zh-CN">中文站：海外 AI 订阅支付问题笔记</a></li>
+    </ul>
+  </nav>
 
 <footer class="site">
   <div class="wrap">
