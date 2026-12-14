@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT Plus Renewal Failed: What OpenAI Publishes and What It Does Not</title>
+<meta name="description" content="Every page on a failed ChatGPT Plus renewal says retry later. None can say how many times, how far apart, or how long the grace period is, because OpenAI does not publish those numbers. This page quotes what the official billing pages do say, and marks the rest as unpublished.">
+<link rel="canonical" href="https://waiav123.github.io/chatgpt-renewal-failed/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="ChatGPT Plus Renewal Failed: What OpenAI Publishes and What It Does Not">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many times will OpenAI retry a failed ChatGPT Plus renewal?","acceptedAnswer":{"@type":"Answer","text":"OpenAI does not publish a retry count for directly billed renewals. The official billing pages describe the retry as something you do from the outstanding invoice, and the only mention of automatic retrying on those pages refers to Apple for App Store billing. Treat any specific number you read online as community observation, not policy."}},
+{"@type":"Question","name":"How long is the grace period before the plan drops to Free?","acceptedAnswer":{"@type":"Answer","text":"No grace period length is published. The official troubleshooting article goes straight from a failed payment to steps you take, and the billing FAQ confirms that a failed payment method leads to a downgrade without stating when. Pages that quote a number of days are not quoting OpenAI."}},
+{"@type":"Question","name":"I added a new card. Why is the renewal still showing as failed?","acceptedAnswer":{"@type":"Answer","text":"Because adding a card does not pay an outstanding invoice. OpenAI states that adding a new card does not confirm a failed renewal has been paid, and that the subscription and payment status have to be checked on the platform where you subscribed."}},
+{"@type":"Question","name":"The invoice already shows as paid. Should I retry the payment?","acceptedAnswer":{"@type":"Answer","text":"No. The official guidance is not to retry a payment when the invoice is paid or void. A second attempt on a settled invoice risks a duplicate authorisation and does not speed anything up."}},
+{"@type":"Question","name":"Does paying the failed invoice restore automatic renewal?","acceptedAnswer":{"@type":"Answer","text":"Not by itself. OpenAI states that paying an invoice alone does not confirm that future automatic payments are authorised. After settling the invoice, the card on file has to be the one that will be charged on the next cycle."}}
+]}
+</script>
+<style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e3e3e3;--accent:#0f5c4d;--bg:#fbfaf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:#fff}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.02em}
+nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+h1{font-size:1.75rem;line-height:1.35;margin:32px 0 10px}
+h2{font-size:1.2rem;margin:36px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:22px 0 8px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+.lead{font-size:1.05rem}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f3f1eb;font-weight:600}
+code{background:#efeee9;padding:1px 5px;border-radius:3px;font-size:13px}
+ul,ol{padding-left:22px}
+li{margin:6px 0}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--line);background:#fff;color:#333;font-size:14px}
+.callout{border-left:3px solid var(--accent);background:#fff;padding:12px 16px;margin:24px 0;font-size:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;color:var(--muted);font-size:13px;background:#fff}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Payment Error Notes</a>
+    <nav>
+      <a href="#table">Ownership</a>
+      <a href="#unknown">The missing numbers</a>
+      <a href="#steps">Steps</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1>ChatGPT Plus renewal failed: what OpenAI publishes, and what it does not</h1>
+  <p class="meta">Checked 15 December 2026 · about 1,800 words · 9 minute read · sources linked</p>
+
+  <p class="lead">Every page on this query tells you to retry later. Almost none can tell you how many times, how far apart, or how long you have before the plan drops, because those four numbers are not published anywhere official.</p>
+
+  <p>This page separates the two: the parts that are quotable from OpenAI's own billing documentation, and the parts that are simply unknown. It sells no cards, no accounts and no services. The reason for the separation is practical: a page that invents "three retries over five days" sends people to retry a payment that official guidance says not to retry.</p>
+
+  <h2 id="table">Which party owns each failure</h2>
+
+  <p>A failed ChatGPT Plus renewal resolves at one of four parties, and the wording you see at checkout rarely says which; the table gives the party to check first, the action that belongs to them, and whether a retry is even permitted at that point.</p>
+
+  <table>
+    <thead>
+      <tr><th>Symptom</th><th>Responsible party</th><th>Action</th><th>Retry window</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>"Your credit card was declined" on a renewal</td>
+        <td>You</td>
+        <td>Open the outstanding invoice under Billing and read its status</td>
+        <td>only if invoice shows unpaid</td>
+      </tr>
+      <tr>
+        <td>Invoice already marked paid, plan still lapsed</td>
+        <td>Merchant</td>
+        <td>Check subscription status on the platform you paid through</td>
+        <td>do not retry</td>
+      </tr>
+      <tr>
+        <td>Invoice marked void</td>
+        <td>Merchant</td>
+        <td>Ask for the invoice to be reissued before paying anything</td>
+        <td>do not retry</td>
+      </tr>
+      <tr>
+        <td>New card added, renewal still failing</td>
+        <td>You</td>
+        <td>Adding a card does not settle the failed invoice; pay that invoice</td>
+        <td>after invoice is paid</td>
+      </tr>
+      <tr>
+        <td>Decline mentioning authentication or 3D Secure</td>
+        <td>Issuer</td>
+        <td>Complete the verification step with the issuer, then return</td>
+        <td>immediately</td>
+      </tr>
+      <tr>
+        <td>Prepaid or non-bank-issued card refused</td>
+        <td>Processor</td>
+        <td>Switch to a standard credit or debit card issued in a supported region</td>
+        <td>next billing cycle</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Bottom line: the invoice status decides whether a retry is allowed at all, and the official guidance explicitly forbids retrying a payment once the invoice is paid or void.</p>
+
+  <h2 id="unknown">The four numbers nobody publishes</h2>
+
+  <p>Search results on this query are full of specific figures: three attempts, five days of grace, downgrade at day seven. None of those figures appears in OpenAI's billing documentation. What the documentation does contain is the opposite: a hand-off to you, with no time window attached.</p>
+
+  <table>
+    <thead>
+      <tr><th>Number people ask for</th><th>What official documentation says</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Automatic retry count</td><td>Only Apple is described as retrying a failed renewal</td><td>not published</td></tr>
+      <tr><td>Interval between attempts</td><td>No schedule of any kind appears on the billing pages</td><td>not published</td></tr>
+      <tr><td>Grace period length</td><td>The troubleshooting article moves straight to user actions</td><td>not published</td></tr>
+      <tr><td>Day the plan drops to Free</td><td>Failed payment is documented as a path to a downgrade without a date</td><td>not published</td></tr>
+    </tbody>
+  </table>
+
+  <p>The relevant official passage, from the billing troubleshooting article, is a hard constraint rather than a schedule:</p>
+
+  <blockquote>"Don't retry a payment if the invoice is paid or void."</blockquote>
+
+  <p>The same article also explains why the checkout message is so vague: the merchant does not receive the reason. OpenAI states that it typically does not receive detailed decline reasons from banks, and that contacting the bank directly is often the quickest route. That single sentence explains most of the confusion on this query: two people with the same on-screen message can be in completely different situations.</p>
+
+  <h2 id="apple">Direct billing and App Store billing behave differently</h2>
+
+  <p>The billing path matters more than the card. A subscription bought inside the iOS app is billed by Apple, and Apple's own retry behaviour applies; a subscription bought on the web is billed directly and follows the invoice flow instead.</p>
+
+  <p>This is where a lot of failed fixes come from. Someone reads that "Apple can retry a failed renewal", assumes the same applies to a web subscription, and waits for a retry that will never come. The two paths also differ in where you fix the card: an App Store subscription is updated in the Apple account, a web subscription in the OpenAI billing page, and neither reads the other.</p>
+
+  <div class="callout">
+    One check settles the path question in seconds: the merchant line on your card statement. If it says Apple, you are on App Store billing; if it says OpenAI, you are on direct billing. The invoice flow described above only applies to the second case.
+  </div>
+
+  <h2 id="steps">What to do, in order</h2>
+
+  <ol>
+    <li><b>Confirm the billing path.</b> Statement merchant line Apple means App Store billing; anything else means direct billing. The two have different dashboards and different retry behaviour.</li>
+    <li><b>Open the invoice, not the plan page.</b> Under Billing, find the outstanding invoice. Its status is paid, unpaid or void, and that status decides whether anything else is safe to do.</li>
+    <li><b>If it shows void, stop.</b> A void invoice needs to be reissued; paying or retrying against it cannot succeed and may create a duplicate authorisation.</li>
+    <li><b>If it shows unpaid, pay that invoice specifically.</b> Adding a new card does not pay it. If the invoice offers an alternative method, complete that method and return to check the invoice is marked paid.</li>
+    <li><b>Confirm the card on file is the one that will be charged next cycle.</b> Paying an invoice does not by itself restore the automatic authorisation, so the card and its billing details need to be correct before the next renewal</li>
+    <li><b>Only then consider a manual retry, once.</b> If the decline mentioned authentication, complete the verification step with the issuer first; without that, a retry reproduces the same refusal.</li>
+  </ol>
+
+  <h2>What the on-screen wording actually maps to</h2>
+
+  <p>OpenAI's own decline article groups failures under four headings, and each points at a different owner. Knowing which heading your case belongs to is more useful than knowing the wording, because the wording is merchant-side and the heading is not.</p>
+
+  <ul>
+    <li><b>Bank declined.</b> The issuer refused the authorisation. Only the issuer can say why, and only the issuer can clear a block.</li>
+    <li><b>Prepaid cards.</b> Prepaid instruments are not accepted in some flows, and are explicitly excluded for API credit purchases.</li>
+    <li><b>Unsupported region or card issuance.</b> The card must be issued by a bank in a supported region, which is a property of the card, not of your account address.</li>
+    <li><b>Billing address mismatch.</b> The address entered must match the one the issuer holds, and a mismatch fails before any balance or risk check is meaningful.</li>
+  </ul>
+
+  <p>3D Secure failures sit alongside these as a separate heading on the same page, with wording that varies between "authentication required" and "3D Secure attempt failed". Both mean the verification step did not complete, not that the card is empty.</p>
+
+  <h2 id="faq">Questions this query actually asks</h2>
+
+  <details open>
+    <summary>How many times will OpenAI retry a failed renewal?</summary>
+    <p>Not published. The billing pages describe retrying as something you do from the outstanding invoice, and the only automatic retry mentioned on those pages belongs to Apple for App Store billing. Treat any specific number you read online as community observation rather than policy.</p>
+  </details>
+
+  <details>
+    <summary>How long is the grace period before the plan drops to Free?</summary>
+    <p>No grace period length is published. The troubleshooting article goes straight from a failed payment to steps you take, and the billing FAQ confirms that a failed payment method leads to a downgrade without stating when. Pages quoting a number of days are not quoting OpenAI.</p>
+  </details>
+
+  <details>
+    <summary>I added a new card. Why is the renewal still showing as failed?</summary>
+    <p>Because adding a card does not pay an outstanding invoice. OpenAI states that adding a new card does not confirm a failed renewal has been paid, and that subscription and payment status have to be checked on the platform where you subscribed.</p>
+  </details>
+
+  <details>
+    <summary>The invoice already shows as paid. Should I retry the payment?</summary>
+    <p>No. The official guidance is not to retry a payment when the invoice is paid or void. A second attempt on a settled invoice risks a duplicate authorisation and does not speed anything up.</p>
+  </details>
+
+  <details>
+    <summary>Does paying the failed invoice restore automatic renewal?</summary>
+    <p>Not by itself. OpenAI states that paying an invoice alone does not confirm that future automatic payments are authorised. After settling the invoice, the card on file has to be the one that will be charged on the next cycle.</p>
+  </details>
+
+  <h2>Sources</h2>
+  <ul>
+    <li>OpenAI, <a href="https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined">Why was my credit card declined</a>, read 15 December 2026.</li>
+    <li>OpenAI, <a href="https://help.openai.com/en/articles/7242622-troubleshooting-chatgpt-plus-or-pro-renewal-payments">Troubleshooting ChatGPT Plus or Pro renewal payments</a>, read 15 December 2026.</li>
+  </ul>
+
+  <h2>Related notes</h2>
+  <ul>
+    <li><a href="https://waiav123.github.io/card-declined-ai/">Card declined on an AI subscription: seven reasons and who owns each</a></li>
+    <li><a href="https://waiav123.github.io/code-51-declined/">Card declined with code 51: what the code says about ownership</a></li>
+    <li><a href="https://waiav123.github.io/3d-secure-failed/">3D Secure verification failed on a subscription: the seven checks, in order</a></li>
+    <li><a href="https://waiav123.github.io/ai-sub-guide/">AI 订阅报错与掉线：中文排障索引</a></li>
+  </ul>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Payment Error Notes · Independent diagnostic pages on card and subscription errors. No products, no cards, no services sold, no accounts for sale. Official policy changes; the quoted passages are dated.</p>
+  </div>
+</footer>
+
+</body>
+</html>
