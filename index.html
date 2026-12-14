@@ -149,6 +149,28 @@ footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;colo
 
   <p>The test is the receipt. A PayPal receipt means the PayPal schedule applies. An OpenAI receipt means it does not, and the schedule is unpublished. An Apple receipt means the state lives in the App Store subscription screen and the blog posts quoting five days are quoting someone else's system.</p>
 
+  <h3>Google Play: one number published, one number never published</h3>
+
+  <p>The same split shows up on Android, and it is worth spelling out because most articles about "account hold" collapse two different clocks into one. Google publishes the length of the grace period. Google never publishes the length of the account hold that follows it.</p>
+
+  <p>On the developer side, the billing lifecycle page states that a grace period runs from zero to thirty days and is configured by the developer. That is a published range, and it is the only duration in this whole flow that comes with numbers attached. The consumer help page describes what account hold means, in plain language: access to the subscription is removed, the subscription is not cancelled, and paying restores it. Nowhere does it state how long that hold lasts.</p>
+
+  <table>
+    <thead>
+      <tr><th>Figure people quote</th><th>Where it actually appears</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Grace period of 0 to 30 days</td><td>Google Play billing lifecycle documentation, developer side</td><td>published</td></tr>
+      <tr><td>Account hold length</td><td>Described as a state, never given a number, on either the developer or the consumer page</td><td>not published</td></tr>
+      <tr><td>"Sixty days"</td><td>Third-party posts only; absent from both official pages checked, consumer and developer</td><td>no official source</td></tr>
+      <tr><td>Number of charge retries</td><td>Not stated as a count in either page</td><td>not published</td></tr>
+    </tbody>
+  </table>
+
+  <p>So when you read that an Android subscription "holds for sixty days", you are reading someone's arithmetic, not Google's wording. The two documented facts are narrower and more useful: the grace window is set by whoever sold you the subscription and can be as short as zero, and once it ends, the state changes to a hold in which access stops but billing has not been cancelled.</p>
+
+  <p>That last point matters for what you do next. During a hold, cancelling is still possible and usually the only way to stop the next charge from being attempted. Paying restores access without a new subscription being created. Neither action requires waiting out a number, which is why the missing figure matters less than it looks: the decision point is the screen message, not the calendar.</p>
+
   <h2 id="apple">Direct billing and App Store billing behave differently</h2>
 
   <p>The billing path matters more than the card. A subscription bought inside the iOS app is billed by Apple, and Apple's own retry behaviour applies; a subscription bought on the web is billed directly and follows the invoice flow instead.</p>
